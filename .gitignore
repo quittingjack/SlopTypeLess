@@ -1,0 +1,35 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Build & distribution artifacts
+build/
+dist/
+
+# Local secrets, configs, history, logs & test audio
+config.json
+history.json
+.env
+.env.*
+*.log
+*.log.*
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.key
+*.pem
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

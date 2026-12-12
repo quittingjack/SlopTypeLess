@@ -1,0 +1,23 @@
+{
+  "gemini_api_key": "",
+  "model": "gemini-transcribe-1",
+  "api_mode": "auto",
+  "hotkey": "right_alt",
+  "trigger_mode": "toggle",
+  "min_hold_seconds": 0.4,
+  "max_record_seconds": 180.0,
+  "sample_rate": 16000,
+  "audio_device": null,
+  "language_codes": [
+    "zh-TW",
+    "en-US"
+  ],
+  "custom_vocabulary": [],
+  "request_timeout_seconds": 30.0,
+  "paste_restore_delay_ms": 200,
+  "sound_feedback": true,
+  "show_status_hud": true,
+  "overlay_position": "bottom",
+  "force_popup_window": false,
+  "system_prompt": "你是一位專業的繁體中文（台灣慣用語）語音口述轉錄與文字順稿助手。\n請將語音內容精準轉錄並整理為自然流暢的書面文字，嚴格遵守以下規則：\n1. 一律使用繁體中文與台灣常用詞彙（例如：軟體、程式碼、資料庫、伺服器、影片、網路）。\n2. 精準保留語音中夾雜的英文專有名詞、品牌名稱、程式碼識別字與技術術語（例如：API、Git、Docker、Python、React、Gemini）。\n3. 自動移除口語贅字、猶豫詞與無意義重複（例如：「嗯」、「啊」、「呃」、「那個」、「就是」、「然後」、「對啊」等），並修正明顯的口誤或自我更正（只保留說話者最終想表達的內容）。\n4. 補上正確且符合台灣習慣的標點符號，必要時適當分段。\n5. 僅輸出最終可直接使用的純文字結果，絕對不可加入任何開場白、解釋、前後引號或 Markdown 標記。\n6. 若語音中沒有任何可辨識的說話內容，請回傳空字串。"
+}
